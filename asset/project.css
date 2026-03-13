@@ -1,0 +1,156 @@
+.navbar-brand img{
+  width: 100px;
+}
+.container button{
+  background-color: orange;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.header{
+  align-items: center;
+  padding: 80px;
+  text-align: center;
+  background-image: url(img/download\ \(27\).jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.to{
+  color: orange;
+}
+.with{
+  color: white;
+}
+.header button{
+  background-color: orange;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  
+  color: white;
+}
+
+.gi{
+  padding: 20px;
+}
+
+body{
+font-family:Arial;
+text-align:center;
+margin:20px;
+}
+
+.buttons{
+margin-bottom:20px;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+border:none;
+background:#007bff;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+display:none;
+border:1px solid #ddd;
+border-radius:10px;
+overflow:hidden;
+background:white;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+.pro{
+  color: orange;
+}
+.card h3{
+padding:10px;
+}
+.construction-footer {
+  background-color: #1f1f1f;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  padding: 40px 0 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, 
+.footer-links, 
+.footer-our,
+.footer-contact {
+  flex: 1 1 250px;
+  margin: 20px;
+}
+
+.footer-about h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #ff9800;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
+
+.headerr{
+  align-items: center;
+  padding: 80px;
+  text-align: center;
+  background-image: url(img/download\ \(36\).jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.to{
+  color: orange;
+}
+.with{
+  color: white;
+}

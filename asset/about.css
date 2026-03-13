@@ -1,0 +1,275 @@
+.navbar-brand img{
+  width: 100px;
+}
+
+
+.header{
+  align-items: center;
+  padding: 70px;
+  text-align: center;
+  background-image: url(img/download\ \(27\).jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 280px;
+}
+.to{
+  color: orange;
+}
+.with{
+  color: white;
+}
+.cer{
+  box-shadow: 2px 3px 3px rgb(248, 83, 7);
+  background-color: white;
+  border-radius: 38px;
+  gap: 10px;
+  color: black;
+  padding: 20px;
+  margin: 1px;
+
+}
+.header button{
+  background-color: orange;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.gridd{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  color: white;
+
+}
+.zo{
+  color: orange;
+}    
+.container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:40px;
+padding: 80px;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.left{
+flex:1;
+min-width:300px;
+}
+.left h1{
+font-size:36px;
+margin-bottom:15px;
+}
+
+.left p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.left button{
+padding:10px 20px;
+border:none;
+background:#007bff;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.right{
+flex:1;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+min-width:300px;
+}
+
+.right img{
+width:100%;
+border-radius:10px;
+}
+
+@media(max-width:768px){
+
+.container{
+flex-direction:column;
+text-align:center;
+}
+
+.right{
+grid-template-columns:1fr;
+}
+
+}
+
+.eye{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  color: black;
+  width: 80%;
+  align-items: center;
+  margin: 60px;
+  gap: 40px;
+  text-align: center;
+}
+.eyess{
+  box-shadow: 3px 5px 8px rgba(0,0,0, 0.1);
+  background-color: rgb(9, 9, 63);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+  align-items: center;
+
+}
+.eyes img{
+  width: 20%;
+  align-items: center;
+  text-align: center;
+}
+.eyess img{
+  width: 20%;
+  align-items: center;
+  text-align: center;
+}
+.eyes{
+  box-shadow: 3px 5px 8px rgba(0,0,0, 0.1);
+  background-color: #ff9800;
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+
+}
+
+
+
+.inter{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  color: black;
+  align-items: center;
+  margin: 60px;
+  text-align: center;
+}
+.oo{
+  text-align: center;
+}
+.men img{
+  width: 40%;
+}
+.men{
+  box-shadow: 3px 5px 8px rgba(0,0,0, 0.1);
+  border-radius: 8px;
+}
+
+
+
+.meet{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  color: black;
+  text-align: center;
+}
+.met img{
+  border-radius: 500px;
+}
+.team{
+  text-align: center;
+}
+
+
+.heade{
+  align-items: center;
+  padding: 80px;
+  text-align: center;
+  background-image: url(img/download\ \(27\).jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.too{
+  color: orange;
+}
+.withh{
+  color: white;
+}
+.heade button{
+  background-color: orange;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  color: white;
+}
+
+.construction-footer {
+  background-color: #1f1f1f;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  padding: 40px 0 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, 
+.footer-links, 
+.footer-our,
+.footer-contact {
+  flex: 1 1 250px;
+  margin: 20px;
+}
+
+.footer-about h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #ff9800;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
+
+.headerr{
+  align-items: center;
+  padding: 80px;
+  text-align: center;
+  background-image: url(img/download\ \(36\).jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.to{
+  color: orange;
+}
+.with{
+  color: white;
+}
